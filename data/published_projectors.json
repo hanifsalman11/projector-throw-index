@@ -844,5 +844,14 @@
     "throw_ratio_badge": "1.2–1.5:1 Throw",
     "lumens": 2800,
     "date": "2026-12-01"
+  },
+  {
+    "model_name": "Epson Projector   Simulator",
+    "slug": "epson-projector-simulator-throw-distance-calculator",
+    "title": "Epson Projector   Simulator Throw Distance & Screen Size Calculator (2026)",
+    "description": "Calculate exact lens-to-screen throw distance, screen dimensions, and ceiling mount placement for the Epson Projector   Simulator.",
+    "throw_ratio_badge": "1.2–1.5:1 Throw",
+    "lumens": 2800,
+    "date": "2026-12-11"
   }
 ]

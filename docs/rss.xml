@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/projector-throw-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Epson Projector   Simulator Throw Distance & Screen Size Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/projector-throw-index/epson-projector-simulator-throw-distance-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/projector-throw-index/epson-projector-simulator-throw-distance-calculator.html</guid>
+      <description>Calculate exact lens-to-screen throw distance, screen dimensions, and ceiling mount placement for the Epson Projector   Simulator.</description>
+    </item>
+    <item>
       <title>Xgimi Horizon 20 Throw Distance & Screen Size Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/projector-throw-index/xgimi-horizon-20-throw-distance-calculator.html</link>
       <guid>https://hanifsalman11.github.io/projector-throw-index/xgimi-horizon-20-throw-distance-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/projector-throw-index/xgimi-ratio-throw-distance-calculator.html</link>
       <guid>https://hanifsalman11.github.io/projector-throw-index/xgimi-ratio-throw-distance-calculator.html</guid>
       <description>Interactive Xgimi  Ratio throw distance calculator. Calculate exact lens-to-screen distance (between 10.5 ft and 13.1 ft for 120"), ceiling mount offset, and ALR screen size.</description>
-    </item>
-    <item>
-      <title>Xgimi Throw Distance & Screen Size Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/projector-throw-index/xgimi-throw-distance-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/projector-throw-index/xgimi-throw-distance-calculator.html</guid>
-      <description>Interactive Xgimi throw distance calculator. Calculate exact lens-to-screen distance (between 10.5 ft and 13.1 ft for 120"), ceiling mount offset, and ALR screen size.</description>
     </item>
   </channel>
 </rss>
