@@ -853,5 +853,32 @@
     "throw_ratio_badge": "1.2–1.5:1 Throw",
     "lumens": 2800,
     "date": "2026-12-11"
+  },
+  {
+    "model_name": "Xgimi 20",
+    "slug": "xgimi-20-throw-distance-calculator",
+    "title": "Xgimi 20 Throw Distance & Screen Size Calculator (2026)",
+    "description": "Interactive Xgimi 20 throw distance calculator. Calculate exact lens-to-screen distance (between 10.5 ft and 13.1 ft for 120\"), ceiling mount offset, and ALR screen size.",
+    "throw_ratio_badge": "1.2–1.5:1 Throw",
+    "lumens": 2800,
+    "date": "2026-12-20"
+  },
+  {
+    "model_name": "Viewsonic Px700Hdh",
+    "slug": "viewsonic-px700hdh-throw-distance-calculator",
+    "title": "Viewsonic Px700Hdh Throw Distance & Screen Size Calculator (2026)",
+    "description": "Calculate exact lens-to-screen throw distance, screen dimensions, and ceiling mount placement for the Viewsonic Px700Hdh.",
+    "throw_ratio_badge": "1.2–1.5:1 Throw",
+    "lumens": 2800,
+    "date": "2026-12-20"
+  },
+  {
+    "model_name": "Viewsonic Pa503S",
+    "slug": "viewsonic-pa503s-throw-distance-calculator",
+    "title": "Viewsonic Pa503S Throw Distance & Screen Size Calculator (2026)",
+    "description": "Interactive Viewsonic Pa503S throw distance calculator. Calculate exact lens-to-screen distance (between 10.5 ft and 13.1 ft for 120\"), ceiling mount offset, and ALR screen size.",
+    "throw_ratio_badge": "1.2–1.5:1 Throw",
+    "lumens": 2800,
+    "date": "2026-12-20"
   }
 ]
